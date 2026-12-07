@@ -11,7 +11,7 @@
   },
   "description": {
     "zh": "本地索引首次构建、重启复用、损坏恢复、缺失世代指针拒绝启动，以及备份恢复后的索引重建通过限定工程验收；该结果不构成语义检索资格或完整 Node Runtime 资格。",
-    "en": "Initial local index construction, restart reuse, corruption recovery, refusal to start with a missing-generation pointer, and index reconstruction after backup restoration passed bounded engineering acceptance. This does not qualify semantic retrieval or the complete Node Runtime."
+    "en": "Local index build, restart reuse, corruption recovery, missing-generation refusal, and rebuild after backup restoration passed scoped acceptance; semantic retrieval and full Node Runtime remain unqualified."
   },
   "sources": [
     {
