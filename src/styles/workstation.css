@@ -1066,6 +1066,7 @@
   border:0;
   background:#141416;
   grid-template-columns:var(--ws-rail) minmax(0,1fr) minmax(0,var(--ws-inspector-track));
+  grid-template-rows:minmax(0,1fr);
   transition:grid-template-columns 260ms cubic-bezier(.22,.72,.18,1);
 }
 .ws-content-grid[data-inspector-open="true"] {--ws-inspector-track:var(--ws-inspector)}
