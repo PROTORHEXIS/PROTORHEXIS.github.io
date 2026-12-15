@@ -15,7 +15,7 @@
   },
   "sources": [
     {
-      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/pro-origin-local-runtime-20261204.md"
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/pro-ev-20261202-origin-index.md"
     }
   ],
   "publication": "approved"
