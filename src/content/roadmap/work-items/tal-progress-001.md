@@ -7,8 +7,8 @@
     "en": "Modular platform and communication checks"
   },
   "description": {
-    "zh": "首个测试生产节点已通过限定联合验收；界面优先补丁候选获冻结批准，运行时交付恢复限定检查通过。后继运行时联合资格仍受阻，尚未取得正式产品发布资格。",
-    "en": "First test-production node passed scoped integrated acceptance. UI-first patch freeze approved; runtime recovery passed scoped checks. Further joint qualification remains blocked; no product release."
+    "zh": "首个测试生产节点通过限定联合验收，界面优先候选获冻结批准；后继工作区预订、取消和中断恢复通过限定联合验证。完整浏览器流程及生产发布资格尚未建立。",
+    "en": "First test-production node passed scoped acceptance; UI-first freeze approved. Workspace booking, cancellation and interruption recovery passed scoped joint checks. No full browser or production qualification."
   },
   "phase": "qualification",
   "category": "platform",
@@ -23,9 +23,12 @@
     },
     {
       "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tal-ev-20261215-p05c-bounded.md"
+    },
+    {
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tal-ev-20261217-e2-recovery.md"
     }
   ],
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "publication": "approved",
   "delivery": {
     "state": "unassigned"
