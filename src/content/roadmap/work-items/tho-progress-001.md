@@ -7,8 +7,8 @@
     "en": "Independent rental-service validation"
   },
   "description": {
-    "zh": "租赁模块完成后继候选浏览器业务验证，34项测试通过。",
-    "en": "The rental module passed 34 browser business tests for the successor candidate."
+    "zh": "租赁模块完成后继候选 34 项浏览器业务测试；预订恢复候选另通过 17 项常规及 16 项实际数据库测试。跨域联合资格仍受阻，未取得生产发布资格。",
+    "en": "The rental module passed 34 successor browser tests. A booking recovery candidate passed 17 regular and 16 real database tests. Cross-domain qualification remains blocked; no production release."
   },
   "phase": "qualification",
   "category": "product",
@@ -17,9 +17,12 @@
   "sources": [
     {
       "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tho-progress-001-20261126.md"
+    },
+    {
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tho-ev-20261213-booking-recovery.md"
     }
   ],
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-16",
   "publication": "approved",
   "delivery": {
     "state": "unassigned"
