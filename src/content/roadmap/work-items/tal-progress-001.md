@@ -7,8 +7,8 @@
     "en": "Modular platform and communication checks"
   },
   "description": {
-    "zh": "首个测试生产节点通过限定验收；工作区租赁业务及启动器更新、数据库恢复通过限定验证。历史浏览器回归仍失败，完整节点升级及正式发布资格未建立。",
-    "en": "First test-production node passed scoped acceptance; workspace rental, Launcher updates and database recovery passed scoped checks. Historical browser regression failed; no full upgrade or release qualification."
+    "zh": "首个测试生产节点通过限定验收；统一工作区、独立模块替换及首单闭环取得限定证据，后继候选完成本地升级回退及测试节点部署复验。完整历史回归、外部支付签署和正式发布资格仍待建立。",
+    "en": "Scoped evidence covers workspace integration, module replacement, first order, local upgrade/rollback and test-node deployment. Full historical regression, live payments, e-signing and release remain open."
   },
   "phase": "qualification",
   "category": "platform",
@@ -32,9 +32,24 @@
     },
     {
       "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tal-ev-20261217-launcher-update.md"
+    },
+    {
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tal-ev-20261218-module-separation.md"
+    },
+    {
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tal-ev-20261219-first-order.md"
+    },
+    {
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tal-ev-20261220-patch04-local-qualification.md"
+    },
+    {
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tal-ev-20261219-unified-workspace.md"
+    },
+    {
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tal-ev-20261220-patch04-test-node.md"
     }
   ],
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-21",
   "publication": "approved",
   "delivery": {
     "state": "unassigned"
