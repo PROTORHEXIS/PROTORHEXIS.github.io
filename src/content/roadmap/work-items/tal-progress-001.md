@@ -7,8 +7,8 @@
     "en": "Modular platform and communication checks"
   },
   "description": {
-    "zh": "首个测试生产节点通过限定验收；统一工作区、独立模块替换及首单闭环取得限定证据，后继候选完成本地升级回退及测试节点部署复验。完整历史回归、外部支付签署和正式发布资格仍待建立。",
-    "en": "Scoped evidence covers workspace integration, module replacement, first order, local upgrade/rollback and test-node deployment. Full historical regression, live payments, e-signing and release remain open."
+    "zh": "统一工作区、模块替换、首单闭环及测试节点部署取得限定证据；后继工作区界面完成源码合并及本地构建验证。完整历史回归、外部支付签署及正式发布资格仍待建立。",
+    "en": "Scoped checks cover workspace, module replacement, first order and test-node deployment; later UI/build changes merged. Full historical regression, live payments, e-signing and release remain open."
   },
   "phase": "qualification",
   "category": "platform",
@@ -47,9 +47,12 @@
     },
     {
       "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tal-ev-20261220-patch04-test-node.md"
+    },
+    {
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tal-ev-20261220-workspace-ui.md"
     }
   ],
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "publication": "approved",
   "delivery": {
     "state": "unassigned"
