@@ -7,8 +7,8 @@
     "en": "Modular platform and communication checks"
   },
   "description": {
-    "zh": "统一工作区、模块替换及测试节点取得限定验收；首个测试版本原合同结项，首批统一身份实际登录、原工作区访问及部署一致性复核完成。更广泛产品资格仍独立。",
-    "en": "Scoped workspace, module and test-node checks completed; initial test contract closed. Initial identity sign-in, workspace access and deployment checks passed; broader product qualification remains."
+    "zh": "统一工作区、模块替换及首个测试版本取得限定验收，原合同结项；统一身份原位交互部署及双端登录通过，只读跨设备接续试运行。实体手机接续、视觉性能及更广泛资格待验。",
+    "en": "Scoped workspace/module checks and initial test contract closure; in-place identity deployed with dual-device sign-in. Read-only handoff trial; actual phone handoff, visual and wider qualification pending."
   },
   "phase": "qualification",
   "category": "platform",
@@ -62,9 +62,15 @@
     },
     {
       "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tal-ev-20261228-initial-identity-acceptance.md"
+    },
+    {
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tal-ev-20261229-identity-inplace-acceptance.md"
+    },
+    {
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tal-ev-20261229-readonly-handoff-trial.md"
     }
   ],
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "publication": "approved",
   "delivery": {
     "state": "unassigned"

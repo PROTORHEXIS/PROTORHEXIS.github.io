@@ -7,8 +7,8 @@
     "en": "ORIGIN FKI knowledge infrastructure"
   },
   "description": {
-    "zh": "来源导入、本地索引、应用、CLI及stdio MCP通过限定验证；标注工作台Windows限定验收回执已归档。Node Runtime部分完成，检索评估与集成受阻，远程MCP和TIC/TIR未启动；跨平台资格未建立。",
-    "en": "Ingestion, index, local app, CLI and stdio MCP scoped PASS; Windows workbench report archived. Node partial; retrieval/integration blocked; remote MCP and TIC/TIR not started; cross-OS unqualified."
+    "zh": "导入、索引、应用、CLI及stdio MCP限定通过；Windows标注回执已归档，历史修订读取候选本地通过、未合并。Node部分完成；检索评估与集成仍受阻，远程MCP、TIC/TIR未启动，跨平台待验。",
+    "en": "Scoped ingest, index, app, CLI, stdio MCP PASS; Windows workbench report archived, revision reads tested (unmerged). Node partial; retrieval/integration blocked; remote MCP/TIC/TIR not started; cross-OS pending."
   },
   "phase": "development",
   "category": "infrastructure",
@@ -26,9 +26,12 @@
     },
     {
       "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/pro-ev-20261208-origin-windows-receipt.md"
+    },
+    {
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/pro-ev-20261228-origin-revision-check.md"
     }
   ],
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-29",
   "publication": "approved",
   "delivery": {
     "state": "unassigned"
