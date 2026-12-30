@@ -1481,3 +1481,12 @@
 .release-change[data-change-state="failed"] small {color:#ff8a81}
 .release-list-enter-active,.release-list-leave-active,.activity-list-enter-active,.activity-list-leave-active,.board-list-enter-active,.board-list-leave-active {transition:opacity 160ms ease}
 .release-list-enter-from,.release-list-leave-to,.activity-list-enter-from,.activity-list-leave-to,.board-list-enter-from,.board-list-leave-to {opacity:0}
+
+/* Keep long activity lists scrolling inside the existing viewport-sized grid.
+   Opening the inspector changes wrapping, not the outer page height. */
+@media (min-width:741px) {
+  .ws-content-grid:has(.event-stream) {
+    contain:size;
+    min-height:max(360px, calc(100dvh - 156px));
+  }
+}
