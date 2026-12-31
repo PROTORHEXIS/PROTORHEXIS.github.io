@@ -7,8 +7,8 @@
     "en": "Programmatic engineering system"
   },
   "description": {
-    "zh": "内部可选工程工具1.0已完成限定发行，跨产品试点与独立候选验收取得证据；保留原生验证路径，长期净收益及正式版全平台复验待建立。",
-    "en": "Internal optional tooling v1.0 issued with scoped cross-product and candidate review evidence. Native checks remain; long-term net benefit and full native retesting are open."
+    "zh": "内部可选工具1.0已发行，跨产品试点及候选验收取得限定证据。Launcher采用对照尚未建立稳定净收益；保留原生验证，长期收益及全平台复验待建立。",
+    "en": "Optional internal v1.0 issued with scoped cross-product and candidate evidence. Launcher comparison has no established stable net benefit; native checks remain, long-term and full-platform checks open."
   },
   "phase": "qualification",
   "category": "infrastructure",
@@ -23,9 +23,12 @@
     },
     {
       "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/pro-ev-20261227-pe-cross-product.md"
+    },
+    {
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/pro-ev-20261230-launcher-pe-comparison.md"
     }
   ],
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-31",
   "publication": "approved",
   "delivery": {
     "state": "unassigned"
