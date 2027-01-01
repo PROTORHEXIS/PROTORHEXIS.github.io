@@ -7,8 +7,8 @@
     "en": "Modular platform and communication checks"
   },
   "description": {
-    "zh": "统一工作区、模块替换及首个测试版本取得限定验收，原合同结项；统一身份原位交互部署及双端登录通过，只读跨设备接续试运行。实体手机接续、视觉性能及更广泛资格待验。",
-    "en": "Scoped workspace/module checks and initial test contract closure; in-place identity deployed with dual-device sign-in. Read-only handoff trial; actual phone handoff, visual and wider qualification pending."
+    "zh": "首个测试版本原合同结项，统一身份双端登录通过；连续交互首阶段限定软件通过，Launcher更新候选隔离验收通过。实体组合、业务体验、视觉性能及更广泛资格仍待验。",
+    "en": "First test scope closed; dual-device identity sign-in passed. Scoped continuity software and isolated Launcher update checks passed. Physical combinations, UX, visual performance and broader qualification open."
   },
   "phase": "qualification",
   "category": "platform",
@@ -68,9 +68,18 @@
     },
     {
       "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tal-ev-20261229-readonly-handoff-trial.md"
+    },
+    {
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tal-ev-20261231-launcher-update-candidate.md"
+    },
+    {
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tal-ev-20261231-uifr-r3-software.md"
+    },
+    {
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/tal-ev-20261231-identity-ux-review.md"
     }
   ],
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2027-01-01",
   "publication": "approved",
   "delivery": {
     "state": "unassigned"
