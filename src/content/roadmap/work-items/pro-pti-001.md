@@ -7,8 +7,8 @@
     "en": "PTI terminal infrastructure"
   },
   "description": {
-    "zh": "独立终端基础设施研究已立项，第一阶段规格候选及36项验收任务书已形成，尚未执行验收。保持已有产品独立；实施、迁移及发行未获准。",
-    "en": "Independent terminal infrastructure research initiated; first-stage specification candidate and 36 acceptance tasks prepared, none run. No implementation, migration or release authorized."
+    "zh": "独立终端基础设施研究已立项，36项完整义务首轮1失败35受阻；优先原生终端系统、后端及工程管理，保持产品独立。完整生成资格、实施及发行待验。",
+    "en": "Terminal infrastructure research initiated; initial full acceptance 1 failed, 35 blocked. Native system/backend/tool administration prioritized. Full generation qualification, implementation and release open."
   },
   "phase": "planned",
   "category": "infrastructure",
@@ -20,9 +20,15 @@
     },
     {
       "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/pro-ev-20261230-pti-research-candidate.md"
+    },
+    {
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/pro-ev-20261231-pti-acceptance-hold.md"
+    },
+    {
+      "url": "https://github.com/PROTORHEXIS/PROTORHEXIS.github.io/blob/main/docs/roadmap-disclosures/pro-ev-20261231-pti-scope-decision.md"
     }
   ],
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "publication": "approved",
   "delivery": {
     "state": "unassigned"
